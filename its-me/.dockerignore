@@ -1,0 +1,45 @@
+# Dependencies
+**/node_modules
+
+# Next.js build artifacts
+**/.next
+**/out
+**/.turbo
+
+# Git
+.git
+.gitignore
+.github
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+**/*.log
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+
+# Testing and coverage
+**/coverage
+**/.nyc_output
+
+# IDE and editor files
+**/.vscode
+**/.idea
+**/*.swp
+
+# OS-generated files
+**/.DS_Store
+**/Thumbs.db
+
+# Documentation
+**/README.md
+
+# TypeScript cache
+**/*.tsbuildinfo
+
+# Deployment metadata
+**/.vercel
